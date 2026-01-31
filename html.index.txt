@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="/">
+    <title>Smart Business Dashboard | PRO</title>
+    <meta name="description" content="A modern, AI-powered personal business dashboard for tracking income, expenses, and marketing efficiency.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-primary: #6366f1;
+            --brand-primary-dark: #4f46e5;
+            --brand-primary-light: #818cf8;
+            --brand-glow: rgba(99, 102, 241, 0.2);
+            --brand-bg-accent: rgba(99, 102, 241, 0.1);
+            --brand-bg-main: #020617;
+            --brand-bg-gradient: radial-gradient(at 0% 0%, hsla(222, 47%, 11%, 1) 0, transparent 50%), 
+                                 radial-gradient(at 50% 0%, hsla(224, 71%, 4%, 1) 0, transparent 50%);
+        }
+
+        [data-theme='ocean'] {
+            --brand-primary: #06b6d4;
+            --brand-primary-dark: #0891b2;
+            --brand-primary-light: #22d3ee;
+            --brand-glow: rgba(6, 182, 212, 0.2);
+            --brand-bg-accent: rgba(6, 182, 212, 0.1);
+            --brand-bg-main: #041d24;
+            --brand-bg-gradient: radial-gradient(at 0% 0%, hsla(192, 80%, 10%, 1) 0, transparent 50%), 
+                                 radial-gradient(at 100% 100%, hsla(180, 70%, 5%, 1) 0, transparent 50%);
+        }
+
+        [data-theme='sunset'] {
+            --brand-primary: #f43f5e;
+            --brand-primary-dark: #e11d48;
+            --brand-primary-light: #fb7185;
+            --brand-glow: rgba(244, 63, 94, 0.2);
+            --brand-bg-accent: rgba(244, 63, 94, 0.1);
+            --brand-bg-main: #1c050a;
+            --brand-bg-gradient: radial-gradient(at 0% 0%, hsla(345, 80%, 10%, 1) 0, transparent 50%), 
+                                 radial-gradient(at 50% 50%, hsla(330, 70%, 5%, 1) 0, transparent 50%);
+        }
+
+        [data-theme='forest'] {
+            --brand-primary: #10b981;
+            --brand-primary-dark: #059669;
+            --brand-primary-light: #34d399;
+            --brand-glow: rgba(16, 185, 129, 0.2);
+            --brand-bg-accent: rgba(16, 185, 129, 0.1);
+            --brand-bg-main: #020f0a;
+            --brand-bg-gradient: radial-gradient(at 0% 0%, hsla(160, 80%, 8%, 1) 0, transparent 50%), 
+                                 radial-gradient(at 100% 0%, hsla(140, 70%, 4%, 1) 0, transparent 50%);
+        }
+
+        [data-theme='amethyst'] {
+            --brand-primary: #8b5cf6;
+            --brand-primary-dark: #7c3aed;
+            --brand-primary-light: #a78bfa;
+            --brand-glow: rgba(139, 92, 246, 0.2);
+            --brand-bg-accent: rgba(139, 92, 246, 0.1);
+            --brand-bg-main: #0e041d;
+            --brand-bg-gradient: radial-gradient(at 0% 0%, hsla(260, 80%, 10%, 1) 0, transparent 50%), 
+                                 radial-gradient(at 50% 100%, hsla(280, 70%, 5%, 1) 0, transparent 50%);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-bg-main);
+            background-image: var(--brand-bg-gradient);
+            min-height: 100vh;
+            color: #f8fafc;
+            transition: background-color 0.8s ease, background-image 0.8s ease;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .bg-brand { background-color: var(--brand-primary); }
+        .bg-brand-dark { background-color: var(--brand-primary-dark); }
+        .bg-brand-light { background-color: var(--brand-primary-light); }
+        .bg-brand-glow { background-color: var(--brand-glow); }
+        .bg-brand-accent { background-color: var(--brand-bg-accent); }
+        .text-brand { color: var(--brand-primary); }
+        .text-brand-light { color: var(--brand-primary-light); }
+        .border-brand { border-color: var(--brand-primary); }
+        .border-brand-glow { border-color: var(--brand-glow); }
+        .shadow-brand { shadow-color: var(--brand-primary); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
